@@ -1,0 +1,40 @@
+licenza.txt
+
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Questa dispensa può essere letta, scaricata, copiata, stampata e condivisa, anche online, purché si rispettino le condizioni qui sotto.
+
+CHE COSA PUOI FARE
+- Condividere gratuitamente l'opera originale con studenti, colleghi e altre persone, in qualsiasi formato (per esempio PDF o su carta).
+- Convertire il file in un altro formato senza cambiarne il contenuto.
+- Preparare modifiche per uso personale, senza distribuirle.
+
+CHE COSA DEVI RISPETTARE
+
+1. CITARE L'AUTORE (BY)
+Indica correttamente chi ha creato l'opera, la fonte e il collegamento alla licenza. Non presentare l'utilizzo come se fosse approvato dall'autore. Se pertinente, conserva le indicazioni su eventuali modifiche già presenti.
+
+2. NON FARE USO COMMERCIALE (NC)
+Non utilizzare l'opera per scopi principalmente commerciali o per ottenere un compenso economico, salvo diversa autorizzazione.
+
+3. NON DISTRIBUIRE VERSIONI MODIFICATE (ND)
+Puoi condividere la dispensa originale, ma non pubblicare o distribuire traduzioni, adattamenti, rielaborazioni o altre versioni modificate senza un'autorizzazione separata. Cambiare soltanto il formato del file non costituisce, di per sé, una modifica dell'opera.
+
+4. NON AGGIUNGERE NUOVI DIVIETI
+Non puoi imporre condizioni legali o protezioni tecnologiche che impediscano ad altri di fare ciò che questa licenza permette.
+
+ALTRE INFORMAZIONI IMPORTANTI
+- Se rispetti la licenza, l'autrice non può revocare le libertà che ti concede.
+- La licenza non limita gli utilizzi già consentiti dalla legge, né riguarda materiali di pubblico dominio.
+- Non sono fornite garanzie. Altri diritti, per esempio privacy, immagine e diritti morali, possono richiedere ulteriori autorizzazioni.
+- Figure, fotografie e altri materiali appartenenti a terzi possono avere condizioni di utilizzo diverse: controlla le rispettive attribuzioni.
+
+Questa è una spiegazione semplice, non il testo legale della licenza. In caso di dubbi o differenze, fa fede il testo ufficiale.
+
+RIEPILOGO UFFICIALE:
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+TESTO LEGALE COMPLETO:
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en
+
+Per ottenere permessi ulteriori, contatta l'autore attraverso i recapiti del progetto.
